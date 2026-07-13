@@ -2,16 +2,30 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>Mushroom Tab 隐私权政策</title>
+<title>Mushroom Tab Privacy Policy 隐私权政策</title>
 <style>
-  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
   h1 { font-size: 24px; }
   h2 { font-size: 18px; margin-top: 32px; }
   p, li { font-size: 15px; }
   footer { margin-top: 40px; font-size: 13px; color: #888; }
+  .lang-switch { margin-bottom: 24px; }
+  .lang-switch button {
+    padding: 6px 14px; margin-right: 8px; border: 1px solid #ccc; border-radius: 6px;
+    background: #f5f5f5; cursor: pointer; font-size: 14px;
+  }
+  .lang-switch button.active { background: #333; color: #fff; border-color: #333; }
+  #en { display: none; }
 </style>
 </head>
 <body>
+
+<div class="lang-switch">
+  <button id="btn-zh" class="active" onclick="showLang('zh')">中文</button>
+  <button id="btn-en" onclick="showLang('en')">English</button>
+</div>
+
+<div id="zh">
 
 <h1>Mushroom Tab 隐私权政策</h1>
 <p>最后更新日期：2026年7月13日</p>
@@ -50,6 +64,59 @@
 <p>如本政策内容发生变更，我们将更新本页面顶部的"最后更新日期"。建议用户不时查阅本页面以了解最新的隐私权政策。</p>
 
 <footer>Mushroom Tab</footer>
+
+</div>
+
+<div id="en">
+
+<h1>Mushroom Tab Privacy Policy</h1>
+<p>Last updated: July 13, 2026</p>
+
+<p>Mushroom Tab ("the Extension") is a new tab page and website bookmark management tool that helps users organize frequently used sites into workspaces. We take user privacy seriously. This policy explains what information the Extension collects, how it is used, and what it does not do.</p>
+
+<h2>Information We Collect</h2>
+<p>To fulfill the Extension's single purpose of new tab organization and bookmark management, the Extension collects and stores the following information locally on the user's device:</p>
+<ul>
+  <li><strong>Web/browsing records (saved site data)</strong>: the URL, title, and favicon of web pages the user saves via the "one-click save" feature.</li>
+  <li><strong>User activity (click records)</strong>: the most recent click timestamp for each saved site, used to determine whether it has gone unclicked for more than 7 days and to trigger the "wilting" icon reminder.</li>
+  <li><strong>User customization settings</strong>: workspace and sub-category structures, the mushroom icon selected for each site, and background image settings for each workspace.</li>
+</ul>
+
+<h2>Information We Do Not Collect</h2>
+<p>The Extension does not collect and does not require the following types of user data: geolocation information, financial or payment information, authentication information (passwords/credentials), personal communications (emails, texts, chat messages), or health information. The Extension also does not read or scrape webpage content (text, images, audio, video, or hyperlinks).</p>
+
+<h2>How Data Is Stored</h2>
+<p>All of the information above is stored locally in the user's browser (via Chrome's storage API) and is used solely by the Extension itself, so that the user's organization settings persist after the browser is restarted. This data is never uploaded to any server and never leaves the user's device.</p>
+
+<h2>Data Use and Sharing</h2>
+<p>Information collected by the Extension is used solely to fulfill its single purpose — website organization and bookmark management — and is not used for any purpose unrelated to that purpose.</p>
+<p>We do not sell, rent, or otherwise transfer user data to third parties, and we do not use user data to determine creditworthiness, facilitate lending, or for any purpose unrelated to the Extension's single purpose.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>tabs</strong>: Used to read the URL, title, and favicon of the current tab to enable "one-click save," and to identify new tab pages so the Extension's custom new tab interface can be displayed.</li>
+  <li><strong>tabGroups</strong>: Used to coordinate the Extension's workspace organization with the browser's tab organization, making it easier for users to batch-save related tabs into workspaces.</li>
+  <li><strong>storage</strong>: Used to locally store workspace structures, icons, backgrounds, and click timestamp data.</li>
+</ul>
+
+<h2>Contact Us</h2>
+<p>If you have any questions about this privacy policy, please contact us at: <a href="mailto:fungjiewen@gmail.com">fungjiewen@gmail.com</a></p>
+
+<h2>Changes to This Policy</h2>
+<p>If this policy changes, we will update the "Last updated" date at the top of this page. We encourage users to review this page periodically for the latest version.</p>
+
+<footer>Mushroom Tab</footer>
+
+</div>
+
+<script>
+function showLang(lang) {
+  document.getElementById('zh').style.display = lang === 'zh' ? 'block' : 'none';
+  document.getElementById('en').style.display = lang === 'en' ? 'block' : 'none';
+  document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+}
+</script>
 
 </body>
 </html>
